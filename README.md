@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Varughese
 
-<!--
-**jojocoolster/jojocoolster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Senior Microsoft 365, IAM, Security & Compliance Engineer**  
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a seasoned architect and security engineer with deep expertise across:
+
+- **Microsoft 365, Exchange, Active Directory, Hybrid Identity**
+- **Windows Hello for Business deployment and hardening**
+- **PowerShell and PowerAutomate for scalable, secure automation**
+
+
+> “Security isn’t just a feature—it’s a mindset. I build with clarity, compliance, and real-world usability in mind.”
